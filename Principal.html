@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- =====================================================
+     1. HEAD / CONFIGURACIÓN GENERAL
+     ===================================================== -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="title-tag">ABC Electrical Contracting Corp</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/Diselo_Principal.css">
+
+    <!-- Fuentes externas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Enlace externo (no modificado) -->
+    <link
+        href="https://script.google.com/macros/s/AKfycbzHXnMUnLx6rJ3sKMhe6yKk8Zd5yMPYB7HfbNXc48FByv72kUjfGFGSZ74BxKiJ_pD7QQ/exec"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =====================================================
+     2. HEADER / HERO PRINCIPAL
+     ===================================================== -->
+    <header id="start" class="hero-header">
+
+        <!-- =================================================
+         2.1 NAVBAR PRINCIPAL
+         ================================================= -->
+        <nav class="navbar">
+
+            <!-- Menú izquierdo -->
+            <div class="nav-left">
+                <ul>
+                    <a href="#start" data-key="navStart">Start</a>
+                    <li><a href="#about" data-key="navAbout">About Us</a></li>
+                    <li><a href="#services" data-key="navServices">Services</a></li>
+                    <li><a href="#projects" data-key="navProjects">Projects</a></li>
+                    <li><a href="#contact" data-key="navContact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Boton cambio de idioma -->
+            <div class="language-toggle">
+  <input type="checkbox" id="lang-switch" class="check">
+  <label for="lang-switch" class="toggle">
+    <!-- Bandera ES (España) -->
+    <span class="spanish" aria-label="Español">
+      <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+        <rect width="3" height="2" fill="#c60b1e"></rect>
+        <rect y="0.4" width="3" height="1.2" fill="#ffc400"></rect>
+      </svg>
+    </span>
+
+    <span class="slider"></span>
+
+    <!-- Bandera EN (Estados Unidos) -->
+    <span class="english" aria-label="Inglés">
+      <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+        <!-- fondo rojo -->
+        <rect width="3" height="2" fill="#b22234"></rect>
+        <!-- franjas blancas -->
+        <rect y="0.18" width="3" height="0.18" fill="#fff"></rect>
+        <rect y="0.54" width="3" height="0.18" fill="#fff"></rect>
+        <rect y="0.90" width="3" height="0.18" fill="#fff"></rect>
+        <rect y="1.26" width="3" height="0.18" fill="#fff"></rect>
+        <rect y="1.62" width="3" height="0.18" fill="#fff"></rect>
+        <!-- cantón azul -->
+        <rect width="1.2" height="0.84" fill="#3c3b6e"></rect>
+      </svg>
+    </span>
+  </label>
+</div>
+        </nav>
+
+        <!-- =================================================
+         2.2 CONTENIDO DEL HERO
+         ================================================= -->
+        <div class="hero-content">
+            <h1>ABC Electrical Contracting Corp</h1>
+            <p data-key="heroSubheading">Experts in electrical installation, maintenance, and repairs for your home and
+                business.</p>
+            <a href="cotizacion.html" id="hero-btn" class="btn primary-btn">Contact Us</a>
+        </div>
+
+    </header>
+
+    <!-- =====================================================
+     3. CONTENIDO PRINCIPAL
+     ===================================================== -->
+    <main>
+
+        <!-- =================================================
+         3.1 SECCIÓN: ABOUT US
+         ================================================= -->
+        <section id="about" class="section">
+            <div class="container">
+
+                <!-- Encabezado -->
+                <div class="section-header">
+                    <h2 id="about-heading">Care values you can trust</h2>
+                    <p id="about-subheading">
+                         Our team of licensed electricians brings a hight level of expertise and courtesy to 
+                         evert job, with years of experience, we handle proyects of all sizes with precision 
+                         and care. 
+                </div>
+
+                <!-- Contenido -->
+                <div class="about-grid">
+                    <div class="about-item">
+                        <h3 id="mission-heading">Mission</h3>
+                        <p id="mission-text">
+                            To offer safe and lasting electrical solutions, exceeding our clients' expectations.
+                        </p>
+                    </div>
+
+                    <div class="about-item">
+                        <h3 id="vision-heading">Vision</h3>
+                        <p id="vision-text">
+                            To be the leading company in the sector, recognized for our excellence and commitment.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =================================================
+         3.2 SECCIÓN: SERVICES
+         ================================================= -->
+        <section id="services" class="section bg-white">
+            <div class="container">
+
+                <!-- Encabezado -->
+                <div class="section-header">
+                    <h2 id="services-heading">Our Services</h2>
+                    <p id="services-subheading">
+                        Comprehensive solutions for all your electrical needs.
+                    </p>
+                </div>
+
+                <!-- Grid de servicios -->
+                <div class="services-grid">
+
+                    <div class="service-card">
+                        <div class="icon">🏡</div>
+                        <h3 id="service-1-heading">Residential </h3>
+                        <p id="service-1-text">
+                            
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="icon">🏬</div>
+                        <h3 id="service-2-heading">Commercial</h3>
+                        <p id="service-2-text">
+                            
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="icon">🏭</div>
+                        <h3 id="service-3-heading">Industrial</h3>
+                        <p id="service-3-text">
+                            
+                        </p>
+
+                        
+                    </div>
+                    
+                </div>
+            </div>
+
+            <br>
+            <div id="mas-s" class="masS">
+                <p NEW CONSTRUCTION ON AN RENOVATION - SMART HOME SYSTEM INSTALLATIONS - PORTABLE AND STANDBY GENERATOR INSTALLATIONS - EV CHARGER INSTALLATION SERVICE - WIRING AND REWIRING SERVICE  - POOL AND SPA ELECTRICAL WIRING SERVICE - TROOBLESHOOTING - PANEL UPGRADES  - ELECTRICAL INSPECTIONS & MORE.</p>
+            </div>
+
+        </section>
+
+        <!-- =================================================
+         3.3 SECCIÓN: PROJECTS
+         ================================================= -->
+        <section id="projects" class="section">
+            <div class="container">
+
+                <!-- Encabezado -->
+                <div class="section-header">
+                    <h2 id="projects-heading">Our Recent Projects</h2>
+                    <p id="projects-subheading">
+                        Work that speaks for itself: quality, detail, and professionalism in every connection.
+                    </p>
+                </div>
+
+                <!-- Galería -->
+                <div class="projects-grid">
+                    <img src="IMG/1.jpeg" alt="Proyecto residencial">
+                    <img src="IMG/imagen1.jpeg" alt="Instalación comercial">
+                    <img src="IMG/WhatsApp Image 2025-10-02 at 5.31.28 PM (2).jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2025-10-02 at 5.31.29 PM (1).jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2025-10-02 at 5.31.30 PM (2).jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2025-10-26 at 9.14.18 PM.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 2.11.32 PMm.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 2.11.50 PMm.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 2.28.39 PM.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 1.59.16 PM.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 1.59.36 PM.jpeg" alt="">
+                    <img src="IMG/WhatsApp Image 2026-01-11 at 1.59.54 PM.jpeg" alt="">
+                    
+                </div>
+
+            </div>
+        </section>
+
+        <!-- =================================================
+         3.4 SECCIÓN: CONTACT
+         ================================================= -->
+        <section id="contact" class="section bg-light">
+            <div class="container">
+
+                <!-- Encabezado -->
+                <div class="section-header">
+                    <h2 id="contact-heading">Contact Us</h2>
+                    <p id="contact-subheading">
+                        Ready to illuminate your next project? Write or call us for a no-obligation quote.
+                    </p>
+                </div>
+
+                <!-- Información de contacto -->
+                <div class="contact-info">
+                    <a href="tel:+1234567890">📞 631 - 935 - 5762</a>
+                    <a href="mail:info@voltioelectrico.com">📧 abcelectricalc@gmail.com</a>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="social-media">
+
+                    <!-- Redes sociales -->
+                    <!--<a href="">Facebook</a> | <a href="">Instagram</a>-->
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =====================================================
+     4. FOOTER
+     ===================================================== -->
+    <footer>
+
+        <footer class="footer">
+
+            <div class="footer-container">
+
+                <!-- Logo y descripción -->
+                <div class="footer-logo">
+                    <h3>ABC Electrical Contracting Corp</h3>
+                    <hr>
+                    <p data-key="SolElec">
+                        Soluciones eléctricas seguras y confiables para tu hogar y negocio.
+                    </p>
+                </div>
+
+                <!-- Enlaces -->
+                <div class="footer-links">
+                    <h4 data-key="Links">Enlaces</h4>
+                    <ul id="nav-list">
+                        <li><a href="#about" data-key="navAbout">About Us</a></li>
+                        <li><a href="#services" data-key="navServices">Services</a></li>
+                        <li><a href="#projects" data-key="navProjects">Projects</a></li>
+                        <li><a href="#contact" data-key="navContact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contacto -->
+                <div class="footer-contact">
+                    <h4 data-key="contactHeading">Contáctanos</h4>
+                    <p>📞 631 - 935 - 5762</p>
+                    <p>📧 abcelectricalc@gmail.com</p>
+                </div>
+
+            </div>
+
+            <!-- Parte inferior -->
+            <div class="footer-bottom">
+                <p data-key="footerText">
+                    &copy; 2025 ABC Electrical Contracting Corp. Todos los derechos reservados.
+                </p>
+            </div>
+
+        </footer>
+    </footer>
+
+    <!-- =====================================================
+     5. SCRIPTS
+     ===================================================== -->
+    <script src="Js/Lenguaje_princ.js"></script>
+
+</body>
+
+</html>

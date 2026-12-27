@@ -1,0 +1,368 @@
+/* Variables de Color y Estilos Generales */
+:root {
+    --color-primary: #000000; /* Índigo */
+    --color-secondary: #000000; /* Verde */
+    --color-text: #000000;
+    --border-radius: 12px;
+}
+
+body {
+    font-family: 'Inter', sans-serif; 
+    background-image: url("img/rayitos.png"); /*fondo*/
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    padding: 20px;
+    color: var(--color-text);
+}
+
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    border-radius: var(--border-radius);
+    padding: 30px;
+}
+
+/* Encabezado */
+.header {
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0;
+}
+
+.header p {
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-top: 5px;
+}
+
+/* Estilos de Fieldset (Secciones del Formulario) */
+fieldset {
+    border: 2px solid #ccc;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    margin-bottom: 25px;
+    transition: all 0.3s ease;
+}
+
+/* Colores específicos para cada sección */
+.fieldset-contact {
+    border-color: #a5b4fc; 
+    background-color: #eff6ff;
+}
+.fieldset-address {
+    border-color: #6ee7b7; 
+    background-color: #f0fdf4;
+}
+.fieldset-options {
+    border-color: #d8b4fe; 
+    background-color: #f5f3ff;
+}
+
+legend {
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 0 10px;
+    color: var(--color-primary);
+}
+.fieldset-address legend { color: var(--color-secondary); }
+.fieldset-options legend { color: #8b5cf6; }
+
+/* Controles de Formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 5px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]), 
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, 
+select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.3);
+}
+
+/* Estilos para Radio Buttons */
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+}
+
+.radio-item input[type="radio"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border: 2px solid #9ca3af;
+    border-radius: 50%;
+    margin-right: 8px;
+    cursor: pointer;
+    position: relative;
+}
+
+.radio-item input[type="radio"]:checked {
+    border-color: var(--color-primary);
+}
+
+.radio-item input[type="radio"]:checked::before {
+    content: '';
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 8px;
+    height: 8px;
+    background-color: var(--color-primary);
+    border-radius: 50%;
+}
+
+/* Botón de Envío */
+.submit-container {
+    padding-top: 20px;
+}
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 12px 25px;
+    background-color: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.submit-button:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px);
+}
+
+/* Media Queries para Responsividad (el CSS que se adapta) */
+@media (min-width: 600px) {
+    .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .grid-address {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr; 
+        gap: 20px;
+    }
+    
+    .submit-button {
+        width: auto;
+        float: right;
+    }
+
+    .radio-group {
+        gap: 40px;
+    }
+
+    select {
+        max-width: 350px; 
+    }
+}
+
+@media (max-width: 599px) {
+    .container {
+        padding: 20px 15px;
+    }
+    .grid-address {
+        display: block;
+    }
+}
+
+
+
+/*Cambio de idioma - Toggle Switch*/
+
+.language-toggle {
+    --bg-off: #0ea5e9;          /* fondo cuando ES */
+    --bg-on:  #f59e0b;          /* fondo cuando EN */
+    --thumb:  #ffffff;          /* color del círculo */
+    --text:   #ffffff;          /* no usamos texto, pero útil si lo necesites */
+    --muted:  0.35;             /* opacidad bandera inactiva */
+    --glow:   rgba(255, 255, 255, 0.85); /* brillo para resaltar bandera activa */
+
+    /* Fijarlo en la esquina superior derecha para coincidir con la altura en Principal.html */
+    position: fixed;
+    top: 12px; /* ajusta según prefieras */
+    right: 55px; /* coincide con padding-right de .navbar */
+    z-index: 20;
+}
+
+.language-toggle input {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .language-toggle {
+        position: static;
+        transform: none;
+        margin-left: auto;
+        margin-right: 20px;
+        top: auto;
+        z-index: auto;
+    }
+}
+
+/* Variante para usar dentro del formulario */
+.language-toggle--form {
+    position: static;
+    margin: 12px 0 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Estilo del contenedor */
+.toggle {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* Más pequeño para coincidir con la barra */
+    width: 56px;                /* reducido */
+    height: 28px;               /* reducido */
+    background: var(--bg-off);
+    border-radius: 20px;
+    padding: 4px 8px;
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.14);
+}
+
+/* Cambia color de fondo al cambiar idioma */
+.check:checked + .toggle {
+    background: var(--bg-on);
+}
+
+/* El círculo deslizante */
+.slider {
+    position: absolute;
+    left: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;                /* reducido */
+    height: 24px;               /* reducido */
+    background: var(--thumb);
+    border-radius: 50%;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+    z-index: 5; /* poner por encima de las banderas */
+}
+
+/* Mueve el círculo cuando está activado (Inglés) */
+.check:checked + .toggle .slider {
+    left: calc(100% - 4px - 24px);
+}
+
+/* Estilos para las etiquetas de idioma */
+.spanish, .english {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 18px;                /* ajustado para toggle pequeño */
+    height: 12px;
+    position: relative; /* para que z-index tenga efecto */
+    z-index: 1;           /* por debajo del slider */
+}
+
+/* Asegurar que el SVG de la bandera se adapte */
+.toggle .flag { width: 100%; height: auto; display: block; }
+
+/* Estilos para el modal */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semi-transparente */
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 300px;
+    width: 90%;
+}
+
+.modal-content p {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+}
+
+.modal-content button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.modal-content button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+
+

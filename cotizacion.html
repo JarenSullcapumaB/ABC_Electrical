@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- =========================
+     ZONA: HEAD
+========================= -->
+
+<head>
+    <!-- Meta información del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título de la página -->
+    <title>Electrical Information Form</title>
+
+    <!-- Hoja de estilos principal -->
+    <link rel="stylesheet" href="css/Diseño_Cotizacion.css">
+
+    <!-- Enlace externo (Google Apps Script) -->
+    <link
+        href="https://script.google.com/macros/s/AKfycbzHXnMUnLx6rJ3sKMhe6yKk8Zd5yMPYB7HfbNXc48FByv72kUjfGFGSZ74BxKiJ_pD7QQ/exec"
+        rel="stylesheet">
+</head>
+
+<!-- =========================
+     ZONA: BODY
+========================= -->
+
+<body>
+
+    <!-- =========================
+         ZONA: HEADER (Toggle idioma)
+    ========================= -->
+    <div class="language-toggle">
+        <!-- Checkbox para cambio de idioma -->
+        <input type="checkbox" id="lang-switch" class="check">
+
+        <!-- Etiqueta visual del toggle -->
+        <label for="lang-switch" class="toggle">
+            <!-- Bandera ES (España) -->
+            <span class="spanish" aria-label="Español">
+                <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+                    <rect width="3" height="2" fill="#c60b1e"></rect>
+                    <rect y="0.4" width="3" height="1.2" fill="#ffc400"></rect>
+                </svg>
+            </span>
+
+            <!-- Slider del toggle -->
+            <span class="slider"></span>
+
+            <!-- Bandera EN (Estados Unidos) -->
+            <span class="english" aria-label="Inglés">
+                <svg class="flag" viewBox="0 0 3 2" aria-hidden="true">
+                    <rect width="3" height="2" fill="#b22234"></rect>
+                    <rect y="0.18" width="3" height="0.18" fill="#fff"></rect>
+                    <rect y="0.54" width="3" height="0.18" fill="#fff"></rect>
+                    <rect y="0.90" width="3" height="0.18" fill="#fff"></rect>
+                    <rect y="1.26" width="3" height="0.18" fill="#fff"></rect>
+                    <rect y="1.62" width="3" height="0.18" fill="#fff"></rect>
+                    <rect width="1.2" height="0.84" fill="#3c3b6e"></rect>
+                </svg>
+            </span>
+        </label>
+    </div>
+
+
+
+    <!-- =========================
+         ZONA: MAIN
+    ========================= -->
+    <div class="container">
+
+        <!-- =========================
+             HEADER DEL FORMULARIO
+        ========================= -->
+        <header class="header">
+            <!-- Título principal -->
+            <h1>Client and Property Information Form</h1>
+
+            <!-- Párrafo descriptivo -->
+            <p>Please fill in the details to request the service quote.</p>
+        </header>
+
+        <!-- =========================
+             FORMULARIO PRINCIPAL
+        ========================= -->
+        <form
+            action="https://script.google.com/macros/s/AKfycbw31b10t4T-7M3FxJY0izDU6dE46-QG2Gbbypf0pBqyYgIJs_G8u9o-GFpuBOCNFbAG/exec"
+            method="POST">
+
+            <!-- =========================
+                 FIELDSET: CONTACT INFORMATION
+            ========================= -->
+            <fieldset class="fieldset-contact">
+                <legend>Contact Information</legend>
+
+                <!-- Grupo nombre y fecha -->
+                <div class="grid-2">
+                    <!-- Campo: nombre del cliente -->
+                    <div class="form-group">
+                        <label for="nombre_cliente">Client Name:</label>
+                        <input type="text" id="nombre_cliente" name="nombre_cliente" required>
+                    </div>
+
+                    <!-- Campo: fecha -->
+                    <div class="form-group">
+                        <label for="fecha">Date:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </div>
+                </div>
+
+                <!-- Campo: hora preferida -->
+                <div class="form-group">
+                    <label for="hora">Preferred Time:</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+
+                <!-- Grupo celular y correo -->
+                <div class="grid-2">
+                    <!-- Campo: celular -->
+                    <div class="form-group">
+                        <label for="celular">Mobile Number:</label>
+                        <input type="tel" id="celular" name="celular" placeholder="XXX-XXX-XXX" required>
+                    </div>
+
+                    <!-- Campo: email -->
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- =========================
+                 FIELDSET: ADDRESS DETAILS
+            ========================= -->
+            <fieldset class="fieldset-address">
+                <legend>Address Details</legend>
+
+                <!-- Dirección postal -->
+                <div class="form-group">
+                    <label for="direccion">Mailing Address:</label>
+                    <input type="text" id="direccion" name="direccion_postal" required>
+                </div>
+
+                <!-- Grupo ciudad / estado / código postal -->
+                <div class="grid-address">
+                    <div class="form-group">
+                        <label for="ciudad">City:</label>
+                        <input type="text" id="ciudad" name="ciudad" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estado">State/Province:</label>
+                        <input type="text" id="estado" name="estado" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="codigo_postal">Zip Code:</label>
+                        <input type="text" id="codigo_postal" name="codigo_postal" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- =========================
+                 FIELDSET: PROPERTY & ELECTRICAL INFO
+            ========================= -->
+            <fieldset class="fieldset-options">
+                <legend>Property and Electrical Information</legend>
+
+                <!-- Tipo de propiedad -->
+                <div class="form-group">
+                    <label class="block-label">Type of Property:</label>
+
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="unifamiliar" name="tipo_vivienda" value="casa_unifamiliar" required>
+                            <label for="unifamiliar">Single-Family Home</label>
+                        </div>
+
+                        <div class="radio-item">
+                            <input type="radio" id="multifamiliar" name="tipo_vivienda" value="vivienda_multifamiliar">
+                            <label for="multifamiliar">Multi-Family Dwelling</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Número de pisos -->
+                <div class="form-group">
+                    <label class="block-label">Number of Floors:</label>
+                    <div class="radio-group">
+                        <div class="radio-item">
+                            <input type="radio" id="un_piso" name="numero_pisos" value="un_piso" required>
+                            <label for="un_piso">One-Story House</label>
+                        </div>
+
+                        <div class="radio-item">
+                            <input type="radio" id="dos_pisos" name="numero_pisos" value="dos_pisos">
+                            <label for="dos_pisos">Two-Story House</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ubicación del panel eléctrico -->
+                <div class="form-group">
+                    <label for="ubicacion_panel">Location of Electrical Panel:</label>
+                    <select id="ubicacion_panel" name="ubicacion_panel" required>
+                        <option value="" disabled selected>Select location</option>
+                        <option value="sotano">Basement</option>
+                        <option value="garaje">Garage</option>
+                        <option value="primera_planta">First Floor</option>
+                    </select>
+                </div>
+
+                <!-- Tamaño del servicio eléctrico -->
+                <div class="form-group">
+                    <label for="tamano_servicio">Electrical Service Size (Amperage):</label>
+                    <select id="tamano_servicio" name="tamano_servicio" required>
+                        <option value="" disabled selected>Select amperage</option>
+                        <option value="100amp">100amp</option>
+                        <option value="150amp">150amp</option>
+                        <option value="200amp">200amp</option>
+                        <option value="300amp">300amp</option>
+                        <option value="400amp">400amp</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <!-- =========================
+                 BOTÓN DE ENVÍO
+            ========================= -->
+            <div class="submit-container">
+                <button type="submit" class="submit-button">
+                    Submit Request
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- =========================
+                 MODAL DE CONFIRMACIÓN
+            ========================= -->
+
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <p id="modal-message">Se subió con éxito</p>
+            <button id="modal-ok-btn">OK</button>
+        </div>
+    </div>
+
+
+    <!-- =========================
+         ZONA: FOOTER (JS)
+    ========================= -->
+    <script src="Js/Lenguaje_form.js"></script>
+
+</body>
+
+</html>
